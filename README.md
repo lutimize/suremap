@@ -19,7 +19,7 @@ The result page shows the plain score next to the number of truly mastered items
 
 A **class view** aggregates learners' share codes (a short string of their choices, no names) into concept-state bars and the most common misconceptions. A synthetic demo class (24 simulated learners, clearly labelled) shows how it works.
 
-Live: https://lutimize.github.io/suremap/
+Live: https://suremap.vercel.app/
 
 ## Run locally
 
