@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SureMap: find the right answers you don't understand yet</title>
+  <meta name="description" content="A three-tier diagnostic for intro Python: answer, reason and confidence together expose lucky guesses and confident misconceptions that a plain score hides.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/"><span class="mark" aria-hidden="true"></span>SureMap</a>
+    <nav>
+      <a href="#/check" data-i18n="navCheck">Take the check</a>
+      <a href="#/class" data-i18n="navClass">Class view</a>
+      <button id="lang" class="lang" type="button" aria-label="Switch language">한국어</button>
+    </nav>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="foot">
+    <span data-i18n="foot">SureMap is a ConstructEd 2026 project. Open source (MIT). Everything runs in your browser; no answers leave this page.</span>
+  </footer>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
